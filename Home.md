@@ -1,6 +1,6 @@
-Welcome to the cssr4africa.github.io wiki!
+Welcome to the CSSR4Africa wiki!
 
-This wiki is under construction.  
+The wiki is under construction.  
 
 Please check back again soon.
 
