@@ -3,10 +3,5 @@ Welcome to the wiki for the Culturally Sensitive Social Robotics for Africa (CSS
 The wiki is primarily a forum for exchanging information among the partners in the project consortium. The majority of the material available here is concerned with the effective operation of the project. Information of interest to others can be found on the [CSSR4Africa website](http://www.cssr4africa.org).
 
 
-# Project Resources
-
-# References 
-
-
 
 
