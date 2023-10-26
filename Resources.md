@@ -7,11 +7,11 @@ Here are the various graphics used in documents, the wiki, and the website.
 
 [CSSR4Africa logo black](https://cssr4africa.github.io/images/CSSRforAfrica_logo_black.png)
 
-[Wits Centenary logo.png](https://cssr4africa.github.io/images/Wits_Centenary_Logo_Large.png)
+[Wits Centenary logo](https://cssr4africa.github.io/images/Wits_Centenary_Logo_Large.png)
 
-[CMU-Africa logo](CMU_Africa_Horiz_SECONDARY_Red_and_Gray.png)
+[CMU-Africa logo](https://cssr4africa.github.io/images/CMU_Africa_Horiz_SECONDARY_Red_and_Gray.png)
 
-[CSSR Scenario high resolution](CSSR_Scenario3A hi res.png)
+[CSSR Scenario high resolution](https://cssr4africa.github.io/images/CSSR_Scenario3A hi res.png)
 
-[CSSR Scenario low resolution](CSSR_Scenario3A.png)
+[CSSR Scenario low resolution](https://cssr4africa.github.io/images/CSSR_Scenario3A.png)
 
