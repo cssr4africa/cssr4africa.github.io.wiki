@@ -11,7 +11,7 @@ Here are the various graphics used in documents, the wiki, and the website.
 
 [CMU-Africa logo](https://cssr4africa.github.io/images/CMU_Africa_Horiz_SECONDARY_Red_and_Gray.png)
 
-[CSSR Scenario high resolution](https://cssr4africa.github.io/images/CSSR_Scenario3A hi res.png)
+[CSSR Scenario high resolution](https://cssr4africa.github.io/images/CSSR_Scenario3_high_res.png)
 
 [CSSR Scenario low resolution](https://cssr4africa.github.io/images/CSSR_Scenario3A.png)
 
