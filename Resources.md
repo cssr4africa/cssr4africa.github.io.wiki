@@ -19,3 +19,4 @@ Here are the various graphics used in documents, the wiki, and the website.
 
 [CSSR Scenario (no map of Africa) low resolution](https://cssr4africa.github.io/images/CSSR_Scenario3B.png)
 
+[CSSR System Architecture](https://cssr4africa.github.io/images/System_Architecture.png)
