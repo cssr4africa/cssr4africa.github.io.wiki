@@ -8,6 +8,8 @@ B. Bruno, C. T. Recchiuto, I. Papadopoulos, A. Saffiotti, C. Koulouglioti, R. Me
 
 C. M. Carpinella, A. B. Wyman, M. A. Perez, and S. J. Stroessner, “The robotic social attributes scale (RoSAS): Development and validation”, in Proceedings of the 2017 ACM/IEEE International Conference on Human-Robot Interaction, ser. HRI ‘17. New York, NY, USA: Association for Computing Machinery, 2017, pp. 254-262. Available at: [link](https://www.researchgate.net/publication/314159812_The_Robotic_Social_Attributes_Scale_RoSAS_Development_and_Validation).
 
+B. J. Dunstan, J. T. K. V. Koh, D. Turnbull Tillman, S. A. Brown (eds.), Cultural Robotics: Social Robots and Their Emergent Cultural Ecologies, Springer, 2023. Available at: [link](https://link.springer.com/book/10.1007/978-3-031-28138-9).
+
 A. Khaliq, U. Köckemann, F. Pecora, A. Saffiotti, B. Bruno, C. Recchiuto, A. Sgorbissa, H.-D. Bui, N. Chong, "Culturally aware Planning and Execution of Robot Actions", IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2018, 326-332. Available at: [link](https://www.researchgate.net/publication/330595765_Culturally_aware_Planning_and_Execution_of_Robot_Actions).
 
 S. Šabanović, C. C. Bennett, and H. R. Lee, "Towards Culturally Robust Robots: A Critical Social Perspective on Robotics and Culture", Proc. HRI Workshop on Culture-Aware Robotics. Available at: [link](https://homes.luddy.indiana.edu/selmas/SabanovicBennettLee%20-%20HRI14%20-%20Towards%20Culturally%20Robust%20Robotics.pdf).
