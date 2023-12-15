@@ -1,3 +1,3 @@
 Welcome to the cssr4africa.github.io wiki!
 
-The CSSR4Africa website is here.
+Also, see the [CSSR4Africa website](http://www.cssr4africa.org).
