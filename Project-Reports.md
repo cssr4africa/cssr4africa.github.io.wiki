@@ -1,1 +1,1 @@
-The first six-monthly progress report is due on 31 December 2023.
+The [First Six-Monthly Progress Report](https://cssr4africa.github.io/deliverables/CSSR4Africa_Deliverable_D8.1.pdf) was submitted on 31 December 2023.
