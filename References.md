@@ -10,7 +10,7 @@ C. M. Carpinella, A. B. Wyman, M. A. Perez, and S. J. Stroessner, “The robotic
 
 B. J. Dunstan, J. T. K. V. Koh, D. Turnbull Tillman, S. A. Brown (eds.), Cultural Robotics: Social Robots and Their Emergent Cultural Ecologies, Springer, 2023. Available at: [link](https://link.springer.com/book/10.1007/978-3-031-28138-9).
 
-R. Ghzouli, T. Berger, E. B. Johnsen, A. Wasowski and S. Dragule, "Behavior Trees and State Machines in Robotics Applications," in IEEE Transactions on Software Engineering, vol. 49, no. 9, pp. 4243-4267, Sept. 2023, doi: 10.1109/TSE.2023.3269081. Available at: [link](https://ieeexplore.ieee.org/document/10106642).
+R. Ghzouli, T. Berger, E. B. Johnsen, A. Wasowski and S. Dragule, "Behavior Trees and State Machines in Robotics Applications," in IEEE Transactions on Software Engineering, vol. 49, no. 9, pp. 4243-4267, Sept. 2023, doi: 10.1109/TSE.2023.3269081. Available at: [link](https://cssr4africa.github.io/references/Ghzoul_et_al_2023.pdf).
 
 A. Khaliq, U. Köckemann, F. Pecora, A. Saffiotti, B. Bruno, C. Recchiuto, A. Sgorbissa, H.-D. Bui, N. Chong, "Culturally aware Planning and Execution of Robot Actions", IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2018, 326-332. Available at: [link](https://www.researchgate.net/publication/330595765_Culturally_aware_Planning_and_Execution_of_Robot_Actions).
 
