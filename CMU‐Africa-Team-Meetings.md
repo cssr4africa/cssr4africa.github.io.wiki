@@ -15,7 +15,7 @@ The agendas and minutes of the weekly team meetings at CMU-Africa in 2025 can be
 [2025-02-10 Agenda](https://cssr4africa.github.io/meetings/2025-02-10_CSSR4Africa_Meeting_Agenda.pdf) <BR>
 [2025-02-04 Minutes](https://cssr4africa.github.io/meetings/2025-02-10_CSSR4Africa_Meeting_Minutes.pdf) <BR>
 
-[2025-02-18 Agenda](https://cssr4africa.github.io/meetings/2025-03-03_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-02-18 Agenda](https://cssr4africa.github.io/meetings/2025-02-18_CSSR4Africa_Meeting_Agenda.pdf) <BR>
 [2025-02-18 Minutes](https://cssr4africa.github.io/meetings/2025-02-18_CSSR4Africa_Meeting_Minutes.pdf) <BR>
 
-[2025-03-03 Agenda](https://cssr4africa.github.io/meetings/2025-02-18_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-03-03 Agenda](https://cssr4africa.github.io/meetings/2025-03-03_CSSR4Africa_Meeting_Agenda.pdf) <BR>
