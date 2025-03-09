@@ -1,1 +1,1 @@
-Task allocations
+[Task Allocations](https://cssr4africa.github.io/tasks/task_allocations.pdf)
