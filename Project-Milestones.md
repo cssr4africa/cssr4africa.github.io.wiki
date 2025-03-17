@@ -1,1 +1,1 @@
-[Task Allocations](https://cssr4africa.github.io/milestones/project_milestones.pdf)
+[Project Milestones](https://cssr4africa.github.io/milestones/project_milestones.pdf)
