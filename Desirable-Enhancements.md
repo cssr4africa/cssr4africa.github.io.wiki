@@ -1,8 +1,10 @@
+The following is a list of desirable enhancements to various nodes in the cssr_system ROS package that were identified during demonstrations.  These enhancements will be implemented once the lab tour use case has been successfully demonstrated, during the second phase of the project in Year 3. 
+
 1. Ensure that the behaviorController does not change overtAttention to social mode after establishing mutual gaze with the visitor. This can cause the robot to fixate on faces other than that of the person with whom it has established mutual gaze, thereby appearing inattentive. 
 
 2. Update the behaviorController to use speech to announce the service that is being called.  Note that this may be problematic for services that take only a short time to complete, e.g., requesting a change in mode of operation. Some appropriate balance is needed.
 
-3. Modify overtAttention seek mode to adhere to cultural norms by dropping the head slightly intermittently to avoid looking at a visitor continuously for long periods.
+3. Modify overtAttention seek mode to adhere to cultural norms by dropping the head slightly intermittently to avoid looking at a visitor continuously for long periods.  The duration of the mutual gaze before dropping the head during seeking mode is specified in the culture knowledge base using the eyeContactDuration key-value pair.
 
 4. Add a key-value pair - deicticHand LEFT | RIGHT | EITHER - to the culture knowledge base. Update behaviorController to query it and pass it to gestureExecution. Update gestureExecution to use it. Update behavior tree accordingly, if necessary.
 
