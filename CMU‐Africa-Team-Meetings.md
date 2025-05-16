@@ -1,50 +1,49 @@
 The agendas and minutes of the weekly team meetings at CMU-Africa in 2025 can be accessed by clicking on the following links.
 
-[2025-01-13 Agenda](https://cssr4africa.github.io/meetings/2025-01-13_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-01-13 Minutes](https://cssr4africa.github.io/meetings/2025-01-13_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-01-20 Agenda](https://cssr4africa.github.io/meetings/2025-01-20_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-01-20 Minutes](https://cssr4africa.github.io/meetings/2025-01-20_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-01-27 Agenda](https://cssr4africa.github.io/meetings/2025-01-27_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-01-27 Minutes](https://cssr4africa.github.io/meetings/2025-01-27_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-02-04 Agenda](https://cssr4africa.github.io/meetings/2025-02-04_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-02-04 Minutes](https://cssr4africa.github.io/meetings/2025-02-04_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-02-10 Agenda](https://cssr4africa.github.io/meetings/2025-02-10_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-02-04 Minutes](https://cssr4africa.github.io/meetings/2025-02-10_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-02-18 Agenda](https://cssr4africa.github.io/meetings/2025-02-18_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-02-18 Minutes](https://cssr4africa.github.io/meetings/2025-02-18_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-03-03 Agenda](https://cssr4africa.github.io/meetings/2025-03-03_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-03-03 Minutes](https://cssr4africa.github.io/meetings/2025-03-03_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-03-10 Agenda](https://cssr4africa.github.io/meetings/2025-03-10_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-03-10 Minutes](https://cssr4africa.github.io/meetings/2025-03-10_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-03-17 Agenda](https://cssr4africa.github.io/meetings/2025-03-17_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-03-17 Minutes](https://cssr4africa.github.io/meetings/2025-03-17_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-03-24 Agenda](https://cssr4africa.github.io/meetings/2025-03-24_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-03-24 Minutes](https://cssr4africa.github.io/meetings/2025-03-24_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-04-01 Agenda](https://cssr4africa.github.io/meetings/2025-04-01_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-04-01 Minutes](https://cssr4africa.github.io/meetings/2025-04-01_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-04-14 Agenda](https://cssr4africa.github.io/meetings/2025-04-14_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-04-14 Minutes](https://cssr4africa.github.io/meetings/2025-04-14_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-04-22 Agenda](https://cssr4africa.github.io/meetings/2025-04-22_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-04-22 Minutes](https://cssr4africa.github.io/meetings/2025-04-22_CSSR4Africa_Meeting_Minutes.pdf) <BR>
-
-[2025-04-28 Agenda](https://cssr4africa.github.io/meetings/2025-04-28_CSSR4Africa_Meeting_Agenda.pdf) <BR>
-[2025-04-28 Minutes](https://cssr4africa.github.io/meetings/2025-04-28_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+[2025-05-19 Agenda](https://cssr4africa.github.io/meetings/2025-05-19_CSSR4Africa_Meeting_Agenda.pdf) <BR>
 
 [2025-05-05 Agenda](https://cssr4africa.github.io/meetings/2025-05-05_CSSR4Africa_Meeting_Agenda.pdf) <BR>
 [2025-05-05 Minutes](https://cssr4africa.github.io/meetings/2025-05-05_CSSR4Africa_Meeting_Minutes.pdf) <BR>
 
-[2025-05-19 Agenda](https://cssr4africa.github.io/meetings/2025-05-19_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-04-28 Agenda](https://cssr4africa.github.io/meetings/2025-04-28_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-04-28 Minutes](https://cssr4africa.github.io/meetings/2025-04-28_CSSR4Africa_Meeting_Minutes.pdf) <BR>
 
+[2025-04-22 Agenda](https://cssr4africa.github.io/meetings/2025-04-22_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-04-22 Minutes](https://cssr4africa.github.io/meetings/2025-04-22_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-04-14 Agenda](https://cssr4africa.github.io/meetings/2025-04-14_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-04-14 Minutes](https://cssr4africa.github.io/meetings/2025-04-14_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-04-01 Agenda](https://cssr4africa.github.io/meetings/2025-04-01_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-04-01 Minutes](https://cssr4africa.github.io/meetings/2025-04-01_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-03-24 Agenda](https://cssr4africa.github.io/meetings/2025-03-24_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-03-24 Minutes](https://cssr4africa.github.io/meetings/2025-03-24_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-03-17 Agenda](https://cssr4africa.github.io/meetings/2025-03-17_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-03-17 Minutes](https://cssr4africa.github.io/meetings/2025-03-17_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-03-10 Agenda](https://cssr4africa.github.io/meetings/2025-03-10_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-03-10 Minutes](https://cssr4africa.github.io/meetings/2025-03-10_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-03-03 Agenda](https://cssr4africa.github.io/meetings/2025-03-03_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-03-03 Minutes](https://cssr4africa.github.io/meetings/2025-03-03_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-02-18 Agenda](https://cssr4africa.github.io/meetings/2025-02-18_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-02-18 Minutes](https://cssr4africa.github.io/meetings/2025-02-18_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-02-10 Agenda](https://cssr4africa.github.io/meetings/2025-02-10_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-02-04 Minutes](https://cssr4africa.github.io/meetings/2025-02-10_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-02-04 Agenda](https://cssr4africa.github.io/meetings/2025-02-04_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-02-04 Minutes](https://cssr4africa.github.io/meetings/2025-02-04_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-01-27 Agenda](https://cssr4africa.github.io/meetings/2025-01-27_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-01-27 Minutes](https://cssr4africa.github.io/meetings/2025-01-27_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-01-20 Agenda](https://cssr4africa.github.io/meetings/2025-01-20_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-01-20 Minutes](https://cssr4africa.github.io/meetings/2025-01-20_CSSR4Africa_Meeting_Minutes.pdf) <BR>
+
+[2025-01-13 Agenda](https://cssr4africa.github.io/meetings/2025-01-13_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-01-13 Minutes](https://cssr4africa.github.io/meetings/2025-01-13_CSSR4Africa_Meeting_Minutes.pdf) <BR>
 
