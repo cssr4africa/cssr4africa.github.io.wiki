@@ -12,7 +12,7 @@ The following is a list of desirable enhancements to various nodes in the cssr_s
 
 * Update the behaviorController to re-prompt after the initial traversal of the behaviorTree, and traverse again. This probably requires the implementation of item 5 above.
 
-* After behaviorController issues a service request to textToSpeech in English, block until the utterance is complete. Since the service request returns immediately, simulate this by estimating the time it takes to speak the message (e.g., assuming a fixed number of words per second, e.g., 2.5 words per second) and pausing for the time it takes to complete speaking the message.
+* After behaviorController issues a service request to textToSpeech in English, block (or simulate blocking behaviour) until the utterance is complete. Since the service request returns immediately, simulate this by estimating the time it takes to speak the message (e.g., assuming a fixed number of words per second, e.g., 2.5 words per second) and pausing for the time it takes to complete speaking the message.
 
 ### Completed Enhancements
 
