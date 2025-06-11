@@ -4,9 +4,9 @@ The following is a list of desirable enhancements to various nodes in the cssr_s
 
 * Add a key-value pair - deicticHand LEFT | RIGHT | EITHER - to the culture knowledge base. Update behaviorController to query it and pass it to gestureExecution. Update gestureExecution to use it. Update behavior tree accordingly, if necessary.
 
-* Implement in all nodes a means of resetting the node through a service call. This will allow a script to reset all nodes using the ROS rosservice command line interface. This will avoid having to kill all active ROS nodes and re-launch to entire system in the case of fatal failure of the system.
+* The overtAttention seek mode now adheres to cultural norms by dropping the head slightly and intermittently to avoid looking at a visitor continuously for long periods.  However, the extent and duration of the nod are currently hard-coded. Update behaviorController to query the culture knowledge base for the nodExtentRespect and eyeContactDuration duration key-value pairs, update or add them to an overtAttention service call, and pass them to the overtAttention node.
 
-* After behaviorController issues a service request to textToSpeech in English, block (or simulate blocking behaviour) until the utterance is complete. Since the service request returns immediately, simulate this by estimating the time it takes to speak the message (e.g., assuming a fixed number of words per second, e.g., 2.5 words per second) and pausing for the time it takes to complete speaking the message.
+* Implement in all nodes a means of resetting the node through a service call. This will allow a script to reset all nodes using the ROS rosservice command line interface. This will avoid having to kill all active ROS nodes and re-launch to entire system in the case of fatal failure of the system.
 
 ### Completed Enhancements
 
@@ -21,8 +21,6 @@ The following is a list of desirable enhancements to various nodes in the cssr_s
    - Unit tests now support testing different execution paths within the mission specification (behavior tree). A new configuration file key enables selection among four partial paths and a complete path.
 
    - The name of each action and condition node are spoken as they is being traversed during execution. The option is provided as a configuration key.
-
-* The overtAttention seek mode now adheres to cultural norms by dropping the head slightly intermittently to avoid looking at a visitor continuously for long periods. The duration of the mutual gaze before dropping the head during seeking mode is specified in the culture knowledge base using the eyeContactDuration key-value pair. 
 
 * The textToSpeech service now includes blocking behavior for a duration proportional to the number of words, ensuring that utterances are completed before the next step proceeds.
  
