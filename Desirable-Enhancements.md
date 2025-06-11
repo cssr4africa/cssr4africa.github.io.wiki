@@ -24,5 +24,5 @@ The following is a list of desirable enhancements to various nodes in the cssr_s
 
 * The overtAttention seek mode now adheres to cultural norms by dropping the head slightly intermittently to avoid looking at a visitor continuously for long periods. The duration of the mutual gaze before dropping the head during seeking mode is specified in the culture knowledge base using the eyeContactDuration key-value pair. 
 
-* The TextToSpeech service now includes blocking behavior for a duration proportional to the number of words, ensuring that utterances are completed before the next step proceeds.
+* The textToSpeech service now includes blocking behavior for a duration proportional to the number of words, ensuring that utterances are completed before the next step proceeds.
  
