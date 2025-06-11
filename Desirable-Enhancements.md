@@ -10,20 +10,19 @@ The following is a list of desirable enhancements to various nodes in the cssr_s
 
 ### Completed Enhancements
 
-- The behaviorController has been updated to provide the following functionality.
+* The behaviorController has been updated to provide the following functionality.
 
-   - overtAttention no longer changes to social mode after establishing mutual gaze with the visitor. This can cause the robot to fixate on faces other than that of the person with whom it has established mutual gaze, thereby appearing inattentive. 
+   - overtAttention is no longer requested to change to social mode after establishing mutual gaze with the visitor. This can cause the robot to fixate on faces other than that of the person with whom it has established mutual gaze, thereby appearing inattentive. 
 
-* The behaviorController now uses speech to announce the service that is being called.  Note that this may be problematic for services that take only a short time to complete, e.g., requesting a change in mode of operation. Some appropriate balance is needed.
+   - The user is prompted before traversing a behavior tree for the first time.
 
-* The behaviorController now prompts before traversing a behavior tree.
+   - The user is prompted after the initial traversal of the behaviorTree to determine whether to quit or traverse again.  
 
-* The behaviorController now re-prompts after the initial traversal of the behaviorTree, and traverse again.  
+   - Unit tests now support testing different execution paths within the mission specification (behavior tree). A new configuration file key enables selection among four partial paths and a complete path.
 
-* The behaviorController unit tests now support testing different execution paths within the mission specification (behavior tree). A new configuration file key enables selection among four partial paths and a complete path.
+   - The name of each action and condition node are spoken as they is being traversed during execution. The option is provided as a configuration key.
 
-* The behaviorController Requests to the TextToSpeech service now include blocking behavior for a duration proportional to the number of words, ensuring that utterances are completed before the next step proceeds.
+* overtAttention seek mode now adheres to cultural norms by dropping the head slightly intermittently to avoid looking at a visitor continuously for long periods. The duration of the mutual gaze before dropping the head during seeking mode is specified in the culture knowledge base using the eyeContactDuration key-value pair. 
 
-* The behaviorController now allows for the enunciation of the name of each action and condition node as it is being traversed during execution. The option is provided as a configuration key.
-
-* Modify overtAttention seek mode to adhere to cultural norms by dropping the head slightly intermittently to avoid looking at a visitor continuously for long periods. The duration of the mutual gaze before dropping the head during seeking mode is specified in the culture knowledge base using the eyeContactDuration key-value pair.  
+* The TextToSpeech service now includes blocking behavior for a duration proportional to the number of words, ensuring that utterances are completed before the next step proceeds.
+ 
