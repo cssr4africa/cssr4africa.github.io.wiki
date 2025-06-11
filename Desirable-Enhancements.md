@@ -12,7 +12,7 @@ The following is a list of desirable enhancements to various nodes in the cssr_s
 
 - The behaviorController has been updated to provide the following functionality.
 
- - overtAttention no longer changes to social mode after establishing mutual gaze with the visitor. This can cause the robot to fixate on faces other than that of the person with whom it has established mutual gaze, thereby appearing inattentive. 
+   - overtAttention no longer changes to social mode after establishing mutual gaze with the visitor. This can cause the robot to fixate on faces other than that of the person with whom it has established mutual gaze, thereby appearing inattentive. 
 
 * The behaviorController now uses speech to announce the service that is being called.  Note that this may be problematic for services that take only a short time to complete, e.g., requesting a change in mode of operation. Some appropriate balance is needed.
 
