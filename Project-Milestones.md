@@ -13,3 +13,5 @@
 [Project Milestones v7](https://cssr4africa.github.io/milestones/project_milestones_v7.pdf)
 
 [Project Milestones v8](https://cssr4africa.github.io/milestones/project_milestones_v8.pdf)
+
+[Project Milestones v9](https://cssr4africa.github.io/milestones/project_milestones_v9.pdf)
