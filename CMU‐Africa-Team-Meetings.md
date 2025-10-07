@@ -1,6 +1,7 @@
 The agendas and minutes of the weekly team meetings at CMU-Africa in 2025 can be accessed by clicking on the following links.
 
 [2025-10-06 Agenda](https://cssr4africa.github.io/meetings/2025-10-06_CSSR4Africa_Meeting_Agenda.pdf) <BR>
+[2025-10-06 Minutes](https://cssr4africa.github.io/meetings/2025-10-06_CSSR4Africa_Meeting_Minutes.pdf) <BR>
 
 [2025-09-29 Agenda](https://cssr4africa.github.io/meetings/2025-09-29_CSSR4Africa_Meeting_Agenda.pdf) <BR>
 [2025-09-29 Minutes](https://cssr4africa.github.io/meetings/2025-09-29_CSSR4Africa_Meeting_Minutes.pdf) <BR>
