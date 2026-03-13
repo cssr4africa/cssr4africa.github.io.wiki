@@ -1,1 +1,0 @@
-Cultural knowledge base selected
