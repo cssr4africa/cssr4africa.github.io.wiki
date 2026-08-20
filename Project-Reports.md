@@ -7,3 +7,5 @@ The [Third Six-Monthly Progress Report](https://cssr4africa.github.io/deliverabl
 The [Fourth Six-Monthly Progress Report](https://cssr4africa.github.io/deliverables/CSSR4Africa_Deliverable_D8.1.4.pdf) was submitted on 17 June 2025.
 
 The [Fifth Six-Monthly Progress Report](https://cssr4africa.github.io/deliverables/CSSR4Africa_Deliverable_D8.1.5.pdf) was submitted on 17 February 2026.
+
+The [Six-Monthly Progress Report](https://cssr4africa.github.io/deliverables/CSSR4Africa_Deliverable_D8.1.6.pdf) was submitted on 20 August 2026.
